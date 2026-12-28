@@ -18,8 +18,7 @@ Works on mobile and desktop, with dark/light mode.
 
 ## Hosting
 
-**GitHub Pages** — the workflow in `.github/workflows/pages.yml` deploys
-on every push to `main`:
+**GitHub Pages** — deployed from the `main` branch (root). Every push to `main` redeploys automatically:
 `https://jsshekar.github.io/travel-itineraries/`
 
 Plans are tentative until booked; prices are planning estimates.
