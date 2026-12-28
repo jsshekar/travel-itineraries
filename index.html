@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Travel Itineraries</title>
+<meta name="description" content="Shareable trip itineraries — routes, day-by-day plans, budgets and hidden gems.">
+<script>
+(function(){var t=null;try{t=localStorage.getItem("travel-theme")}catch(e){}
+if(t!=="light"&&t!=="dark"){t=(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}
+document.documentElement.setAttribute("data-theme",t)})();
+</script>
+<style>
+:root{--bg:#f4f5f3;--surface:#fff;--ink:#14201c;--muted:#5b6b64;--border:#dde3de;--accent:#0e6b4f;--accent-ink:#fff}
+html[data-theme="dark"]{--bg:#0d1512;--surface:#16211c;--ink:#eef4f0;--muted:#a7b8ae;--border:#26362e;--accent:#2ea87e;--accent-ink:#07120d}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
+.wrap{max-width:880px;margin:0 auto;padding:28px 18px 56px}
+header{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+h1{font-size:clamp(28px,6vw,44px);line-height:1.1;margin:8px 0 6px}
+.sub{color:var(--muted);margin:0 0 28px;max-width:56ch}
+button{font:inherit;cursor:pointer;border:1px solid var(--border);background:var(--surface);color:var(--ink);border-radius:999px;padding:8px 14px;white-space:nowrap}
+.card{display:block;text-decoration:none;color:inherit;background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:22px;margin:0 0 16px}
+.card:hover{border-color:var(--accent)}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+.card h2{margin:0 0 6px;font-size:clamp(20px,4vw,26px)}
+.card p{margin:0;color:var(--muted)}
+.meta{margin-top:14px;font-size:14px;color:var(--muted)}
+.meta b{color:var(--ink)}
+.soon{border-style:dashed;color:var(--muted)}
+footer{color:var(--muted);font-size:14px;margin-top:32px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div>
+<h1>Travel Itineraries</h1>
+<p class="sub">Trip plans to share with the group — routes, day-by-day plans, budgets, hidden gems and booking timelines. One page per trip.</p>
+</div>
+<button id="theme" type="button" aria-label="Toggle dark and light mode">🌙 Dark</button>
+</header>
+
+<a class="card" href="hungary-f1-2027/">
+<span class="tag">Formula 1 · Central Europe</span>
+<h2>Hungary F1 2027 — Budapest, Vienna, Prague or Slovenia</h2>
+<p>Two versions to choose between: Vienna + Salzburg + Prague, or Vienna + Ljubljana + Lake Bled + Piran. Hidden gems, offbeat and nature picks included.</p>
+<div class="meta"><b>28 Jul – 15 Aug 2027</b> · 4 people · from Bengaluru · ~₹3.75–3.87L per person</div>
+</a>
+
+<div class="card soon">
+<h2>Next trip goes here</h2>
+<p>Add a folder per trip (e.g. <code>japan-2027/index.html</code>) and a card on this page. See the README in the repo.</p>
+</div>
+
+<footer>Plans are tentative until booked. Prices are planning estimates — recheck before paying.</footer>
+</div>
+<script>
+var b=document.getElementById("theme");
+function label(){b.textContent=document.documentElement.getAttribute("data-theme")==="dark"?"☀️ Light":"🌙 Dark"}
+b.addEventListener("click",function(){var t=document.documentElement.getAttribute("data-theme")==="dark"?"light":"dark";
+document.documentElement.setAttribute("data-theme",t);try{localStorage.setItem("travel-theme",t)}catch(e){}label()});
+label();
+</script>
+</body>
+</html>
