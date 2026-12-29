@@ -12,7 +12,7 @@ Works on mobile and desktop, with dark/light mode.
 
 1. Create a folder named after the trip, e.g. `japan-2027/`
 2. Put the itinerary page inside it as `index.html`
-   (self-contained HTML works best — inline CSS/JS/images)
+   (plain HTML/CSS/JS; photos can live in an `images/` folder next to the page)
 3. Add a card for it in the root `index.html`
 4. Commit and push — the site redeploys automatically
 
